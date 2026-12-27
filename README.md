@@ -1,0 +1,1 @@
+This is a mini (non-automatic) ETL data pipeline project made using Python and SQLite. Uses requests for API usage as well as pandas and matplotlib for simple analysis. See debt_trend.png for the analysis.
